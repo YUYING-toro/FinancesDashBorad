@@ -18,9 +18,12 @@ Install dependencies with:
 pip install -r requirements.txt
 
 ## Run the app
-
-From the project root, run:
-
 streamlit run main.py
 
 The app will open in your browser at the local Streamlit address shown in the terminal.
+
+## Run venv
+source .venv/Scripts/activate
+
+if want to stop:
+deactivate
