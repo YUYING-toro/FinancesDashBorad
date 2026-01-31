@@ -4,6 +4,34 @@ import plotly.express as px
 import json
 import os
 
+category_file = "categories.json"
+
+if "categories" not in st.session_state:
+    st.session_state.categories = {
+        "Uncategorized": [],
+    }
+    
+if os.path.exists(category_file):
+    with open(category_file, "r") as f:
+        st.session_state.categories = json.load(f)
+
+def save_categories():
+    # be called whenever categories are updated
+    with open(category_file, "w") as f:
+        json.dump(st.session_state.categories, f)
+
+
+def add_category_callback():
+    new_category = st.session_state.new_category_input
+
+    if new_category and new_category not in st.session_state.categories:
+        st.session_state.categories[new_category] = []
+        save_categories()
+
+    st.session_state.new_category_input = ""
+
+
+
 def load_transactions(file):
     try:
         df = None
@@ -93,6 +121,16 @@ def main():
             tab1, tab2 = st.tabs(["Debit Transactions", "Credit Transactions"])
 
             with tab1:
+                st.text_input(
+                    "Add New Category?",
+                    key="new_category_input"
+                )
+
+                st.button(
+                    "Add",
+                    on_click=add_category_callback
+                )
+
                 st.write("### Debit Transactions")
                 st.dataframe(debitData)
 
