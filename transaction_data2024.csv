@@ -1,0 +1,152 @@
+Date,Details,Amount,Currency,Debit/Credit,Status
+28 Feb 2024,Card Payment Received,"18,551.62",CAD,Credit,SETTLED
+27 Feb 2024,Online Purchase - Electronics,"1,245.99",CAD,Debit,SETTLED
+27 Feb 2024,Salary Deposit,"4,500.00",CAD,Credit,SETTLED
+26 Feb 2024,ATM Withdrawal,"200.00",CAD,Debit,SETTLED
+26 Feb 2024,Restaurant Payment,"87.45",CAD,Debit,SETTLED
+25 Feb 2024,Insurance Premium,"325.50",CAD,Debit,SETTLED
+25 Feb 2024,Refund - Online Store,"156.78",CAD,Credit,SETTLED
+24 Feb 2024,Grocery Store,"234.56",CAD,Debit,SETTLED
+24 Feb 2024,Gas Station,"65.00",CAD,Debit,SETTLED
+23 Feb 2024,Wire Transfer Received,"2,500.00",CAD,Credit,SETTLED
+23 Feb 2024,Pharmacy,"45.23",CAD,Debit,SETTLED
+22 Feb 2024,Movie Tickets,"38.00",CAD,Debit,SETTLED
+22 Feb 2024,Freelance Payment,"1,850.00",CAD,Credit,SETTLED
+21 Feb 2024,Utility Bill,"156.89",CAD,Debit,SETTLED
+21 Feb 2024,Coffee Shop,"12.50",CAD,Debit,SETTLED
+20 Feb 2024,Rent Payment,"1,800.00",CAD,Debit,SETTLED
+20 Feb 2024,Book Store,"67.99",CAD,Debit,SETTLED
+19 Feb 2024,Investment Dividend,"450.00",CAD,Credit,SETTLED
+19 Feb 2024,Online Subscription,"15.99",CAD,Debit,SETTLED
+18 Feb 2024,Department Store,"345.67",CAD,Debit,SETTLED
+18 Feb 2024,Mobile Phone Bill,"85.00",CAD,Debit,SETTLED
+17 Feb 2024,Parking Fee,"25.00",CAD,Debit,SETTLED
+17 Feb 2024,Bonus Payment,"1,200.00",CAD,Credit,SETTLED
+16 Feb 2024,Gym Membership,"55.00",CAD,Debit,SETTLED
+16 Feb 2024,Fast Food,"23.45",CAD,Debit,SETTLED
+15 Feb 2024,Car Repair,"567.80",CAD,Debit,SETTLED
+15 Feb 2024,Tax Refund,"892.50",CAD,Credit,SETTLED
+14 Feb 2024,Flowers,"75.00",CAD,Debit,SETTLED
+14 Feb 2024,Restaurant - Valentine,"156.90",CAD,Debit,SETTLED
+13 Feb 2024,Freelance Payment,"2,100.00",CAD,Credit,SETTLED
+13 Feb 2024,Internet Bill,"79.99",CAD,Debit,SETTLED
+12 Feb 2024,Grocery Store,"189.34",CAD,Debit,SETTLED
+12 Feb 2024,Pet Supplies,"94.50",CAD,Debit,SETTLED
+11 Feb 2024,Medical Appointment,"150.00",CAD,Debit,SETTLED
+11 Feb 2024,Insurance Claim,"650.00",CAD,Credit,SETTLED
+10 Feb 2024,Hardware Store,"234.78",CAD,Debit,SETTLED
+10 Feb 2024,Cash Deposit,"1,000.00",CAD,Credit,SETTLED
+09 Feb 2024,Clothing Store,"178.99",CAD,Debit,SETTLED
+09 Feb 2024,ATM Withdrawal,"150.00",CAD,Debit,SETTLED
+08 Feb 2024,Consulting Fee,"3,500.00",CAD,Credit,SETTLED
+08 Feb 2024,Car Insurance,"245.00",CAD,Debit,SETTLED
+07 Feb 2024,Hotel Booking,"456.00",CAD,Debit,SETTLED
+07 Feb 2024,Taxi Fare,"35.60",CAD,Debit,SETTLED
+06 Feb 2024,Online Shopping,"289.45",CAD,Debit,SETTLED
+06 Feb 2024,Gift Card Purchase,"100.00",CAD,Debit,SETTLED
+05 Feb 2024,Commission Earned,"875.00",CAD,Credit,SETTLED
+05 Feb 2024,Bakery,"28.50",CAD,Debit,SETTLED
+04 Feb 2024,Dentist Appointment,"250.00",CAD,Debit,SETTLED
+04 Feb 2024,Home Supplies,"123.45",CAD,Debit,SETTLED
+03 Feb 2024,Investment Return,"1,450.00",CAD,Credit,SETTLED
+03 Feb 2024,Streaming Service,"12.99",CAD,Debit,SETTLED
+02 Feb 2024,Furniture Store,"789.00",CAD,Debit,SETTLED
+02 Feb 2024,Music Subscription,"9.99",CAD,Debit,SETTLED
+01 Feb 2024,Payroll Deposit,"5,200.00",CAD,Credit,SETTLED
+01 Feb 2024,Charity Donation,"50.00",CAD,Debit,SETTLED
+31 Jan 2024,Grocery Store,"198.76",CAD,Debit,SETTLED
+31 Jan 2024,Gas Station,"72.30",CAD,Debit,SETTLED
+30 Jan 2024,Restaurant,"94.85",CAD,Debit,SETTLED
+30 Jan 2024,ATM Withdrawal,"300.00",CAD,Debit,SETTLED
+29 Jan 2024,Client Payment,"2,750.00",CAD,Credit,SETTLED
+29 Jan 2024,Office Supplies,"156.80",CAD,Debit,SETTLED
+28 Jan 2024,Electronics Store,"1,299.99",CAD,Debit,SETTLED
+28 Jan 2024,Coffee Shop,"15.75",CAD,Debit,SETTLED
+27 Jan 2024,Water Bill,"45.60",CAD,Debit,SETTLED
+27 Jan 2024,Cash Deposit,"500.00",CAD,Credit,SETTLED
+26 Jan 2024,Movie Streaming,"19.99",CAD,Debit,SETTLED
+26 Jan 2024,Bookstore,"89.50",CAD,Debit,SETTLED
+25 Jan 2024,Fitness Equipment,"345.00",CAD,Debit,SETTLED
+25 Jan 2024,Refund - Cancelled Order,"124.99",CAD,Credit,SETTLED
+24 Jan 2024,Pharmacy,"67.89",CAD,Debit,SETTLED
+24 Jan 2024,Parking Ticket,"80.00",CAD,Debit,SETTLED
+23 Jan 2024,Freelance Project,"1,950.00",CAD,Credit,SETTLED
+23 Jan 2024,Restaurant,"112.40",CAD,Debit,SETTLED
+22 Jan 2024,Home Insurance,"195.00",CAD,Debit,SETTLED
+22 Jan 2024,Online Course,"299.00",CAD,Debit,SETTLED
+21 Jan 2024,Grocery Store,"167.23",CAD,Debit,SETTLED
+21 Jan 2024,Pet Grooming,"85.00",CAD,Debit,SETTLED
+20 Jan 2024,Rent Payment,"1,800.00",CAD,Debit,SETTLED
+20 Jan 2024,Interest Earned,"34.56",CAD,Credit,SETTLED
+19 Jan 2024,Sporting Goods,"234.50",CAD,Debit,SETTLED
+19 Jan 2024,Fast Food,"18.90",CAD,Debit,SETTLED
+18 Jan 2024,Tax Payment,"450.00",CAD,Debit,SETTLED
+18 Jan 2024,Client Invoice,"3,200.00",CAD,Credit,SETTLED
+17 Jan 2024,Department Store,"456.78",CAD,Debit,SETTLED
+17 Jan 2024,Car Wash,"25.00",CAD,Debit,SETTLED
+16 Jan 2024,Electricity Bill,"134.90",CAD,Debit,SETTLED
+16 Jan 2024,ATM Withdrawal,"200.00",CAD,Debit,SETTLED
+15 Jan 2024,Salary Deposit,"4,500.00",CAD,Credit,SETTLED
+15 Jan 2024,Mobile Data,"45.00",CAD,Debit,SETTLED
+14 Jan 2024,Wine Store,"98.50",CAD,Debit,SETTLED
+14 Jan 2024,Hair Salon,"75.00",CAD,Debit,SETTLED
+13 Jan 2024,Hardware Store,"145.67",CAD,Debit,SETTLED
+13 Jan 2024,Dividend Payment,"325.00",CAD,Credit,SETTLED
+12 Jan 2024,Grocery Store,"213.45",CAD,Debit,SETTLED
+12 Jan 2024,Coffee Shop,"11.25",CAD,Debit,SETTLED
+11 Jan 2024,Medical Supplies,"89.99",CAD,Debit,SETTLED
+11 Jan 2024,Cash Back Reward,"45.00",CAD,Credit,SETTLED
+10 Jan 2024,Online Shopping,"567.80",CAD,Debit,SETTLED
+10 Jan 2024,Gas Station,"68.40",CAD,Debit,SETTLED
+09 Jan 2024,Consulting Income,"2,800.00",CAD,Credit,SETTLED
+09 Jan 2024,Restaurant,"134.50",CAD,Debit,SETTLED
+08 Jan 2024,Property Tax,"890.00",CAD,Debit,SETTLED
+08 Jan 2024,ATM Withdrawal,"250.00",CAD,Debit,SETTLED
+07 Jan 2024,Electronics Repair,"125.00",CAD,Debit,SETTLED
+07 Jan 2024,Refund - Warranty Claim,"299.99",CAD,Credit,SETTLED
+06 Jan 2024,Grocery Store,"178.90",CAD,Debit,SETTLED
+06 Jan 2024,Bakery,"34.50",CAD,Debit,SETTLED
+05 Jan 2024,Garden Center,"156.00",CAD,Debit,SETTLED
+05 Jan 2024,Freelance Payment,"1,650.00",CAD,Credit,SETTLED
+04 Jan 2024,Veterinarian,"225.00",CAD,Debit,SETTLED
+04 Jan 2024,Music Store,"67.99",CAD,Debit,SETTLED
+03 Jan 2024,Hotel Stay,"389.00",CAD,Debit,SETTLED
+03 Jan 2024,Bonus Payment,"1,500.00",CAD,Credit,SETTLED
+02 Jan 2024,Gym Membership,"55.00",CAD,Debit,SETTLED
+02 Jan 2024,Restaurant,"98.70",CAD,Debit,SETTLED
+01 Jan 2024,New Year Payment,"250.00",CAD,Debit,SETTLED
+01 Jan 2024,Interest Income,"67.80",CAD,Credit,SETTLED
+31 Dec 2024,Grocery Store,"245.60",CAD,Debit,SETTLED
+31 Dec 2024,Liquor Store,"125.00",CAD,Debit,SETTLED
+30 Dec 2024,Year-End Bonus,"2,500.00",CAD,Credit,SETTLED
+30 Dec 2024,Party Supplies,"178.45",CAD,Debit,SETTLED
+29 Dec 2024,Electronics Store,"899.99",CAD,Debit,SETTLED
+29 Dec 2024,ATM Withdrawal,"400.00",CAD,Debit,SETTLED
+28 Dec 2024,Gift Shopping,"567.80",CAD,Debit,SETTLED
+28 Dec 2024,Restaurant,"156.90",CAD,Debit,SETTLED
+27 Dec 2024,Gas Station,"75.50",CAD,Debit,SETTLED
+27 Dec 2024,Investment Gain,"890.00",CAD,Credit,SETTLED
+26 Dec 2024,Boxing Day Shopping,"1,234.56",CAD,Debit,SETTLED
+26 Dec 2024,Coffee Shop,"18.60",CAD,Debit,SETTLED
+25 Dec 2024,Christmas Dinner,"345.00",CAD,Debit,SETTLED
+25 Dec 2024,Gift Received,"200.00",CAD,Credit,SETTLED
+24 Dec 2024,Grocery Store,"289.45",CAD,Debit,SETTLED
+24 Dec 2024,Flower Shop,"95.00",CAD,Debit,SETTLED
+23 Dec 2024,Pharmacy,"54.30",CAD,Debit,SETTLED
+23 Dec 2024,Commission Payment,"675.00",CAD,Credit,SETTLED
+22 Dec 2024,Toy Store,"234.50",CAD,Debit,SETTLED
+22 Dec 2024,Book Store,"78.99",CAD,Debit,SETTLED
+21 Dec 2024,Car Service,"456.00",CAD,Debit,SETTLED
+21 Dec 2024,Refund - Item Return,"145.00",CAD,Credit,SETTLED
+20 Dec 2024,Rent Payment,"1,800.00",CAD,Debit,SETTLED
+20 Dec 2024,Internet Bill,"79.99",CAD,Debit,SETTLED
+19 Dec 2024,Department Store,"678.90",CAD,Debit,SETTLED
+19 Dec 2024,Fast Food,"24.75",CAD,Debit,SETTLED
+18 Dec 2024,Freelance Income,"2,300.00",CAD,Credit,SETTLED
+18 Dec 2024,Mobile Phone Bill,"85.00",CAD,Debit,SETTLED
+17 Dec 2024,Grocery Store,"201.34",CAD,Debit,SETTLED
+17 Dec 2024,ATM Withdrawal,"300.00",CAD,Debit,SETTLED
+16 Dec 2024,Office Furniture,"1,150.00",CAD,Debit,SETTLED
+16 Dec 2024,Parking Fee,"30.00",CAD,Debit,SETTLED
+15 Dec 2024,Salary Deposit,"4,500.00",CAD,Credit,SETTLED
+15 Dec 2024,Charity Donation,"100.00",CAD,Debit,SETTLED
