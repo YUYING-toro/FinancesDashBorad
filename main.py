@@ -72,7 +72,9 @@ def load_transactions(file):
 
         if "Amount" in df.columns:
             try:
-                df["Amount"] = df["Amount"].str.replace(",", "").astype(float)
+                # normalize amounts: remove commas, convert to numeric safely
+                df["Amount"] = df["Amount"].astype(str).str.replace(",", "")
+                df["Amount"] = pd.to_numeric(df["Amount"], errors="coerce")
             except Exception as e:
                 st.warning(f"Could not convert 'Amount' column to numeric: {e}")
 
@@ -108,12 +110,10 @@ def main():
         # sample csv
         currentFile = pd.read_csv("transaction_data.csv")        
         st.write("### Sample Data Preview")
-    if currentFile is None:
-        st.write("No data to display. Check uploaded file format or view error messages above.")
-    else:
         st.dataframe(currentFile)
 
     # write 2nd section, display Tabs
+    
     if uploaded_file is not None and currentFile is not None:
         payData=handle_payment(currentFile)
         if payData is not None:
@@ -130,10 +130,10 @@ def main():
                     "Add",
                     on_click=add_category_callback
                 )
-
+                #DISPLAY FORM
                 st.write("### Debit Transactions")
                 st.dataframe(debitData)
-
+                # CHART
                 if not debitData.empty and "Amount" in debitData.columns:
                     fig_debit = px.histogram(debitData, x="Amount", nbins=30, title="Debit Amount Distribution")
                     st.plotly_chart(fig_debit)
@@ -145,10 +145,37 @@ def main():
                 if not creditData.empty and "Amount" in creditData.columns:
                     fig_credit = px.histogram(creditData, x="Amount", nbins=30, title="Credit Amount Distribution")
                     st.plotly_chart(fig_credit)
+        else:
+            st.dataframe(currentFile)
 
+            
 def handle_payment(file):
-    debitData = file[file["Debit/Credit"] == "Debit"].copy()
-    creditData = file[file["Debit/Credit"] == "Credit"].copy()
+    # try to locate a column indicating Debit/Credit
+    col = None
+    candidates = ["Debit/Credit", "Debit / Credit", "Credit/Debit", "Type", "Transaction Type", "DebitCredit"]
+    for c in candidates:
+        if c in file.columns:
+            col = c
+            break
+
+    # try normalized lookup (remove spaces and slashes)
+    if col is None:
+        norm_map = {c.lower().replace(' ', '').replace('/', '').replace('_', ''): c for c in file.columns}
+        if 'debitcredit' in norm_map:
+            col = norm_map['debitcredit']
+
+    # If still missing, try to infer from Amount sign if numeric
+    if col is None:
+        if 'Amount' in file.columns and pd.api.types.is_numeric_dtype(file['Amount']):
+            file['Debit/Credit'] = file['Amount'].apply(lambda x: 'Debit' if x < 0 else 'Credit')
+            col = 'Debit/Credit'
+        else:
+            return None
+
+    # create lowercase comparison to be resilient to casing/whitespace
+    values = file[col].astype(str).str.strip().str.lower()
+    debitData = file[values == 'debit'].copy()
+    creditData = file[values == 'credit'].copy()
 
     return debitData, creditData
 
