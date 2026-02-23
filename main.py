@@ -107,6 +107,15 @@ def load_transactions(file):
         st.error(f"Error loading file: {e}")
         return None
 
+def add_item_to_category(category, keyword):
+    keyword = keyword.strip()
+    if keyword and keyword not in st.session_state.categories[category]:
+        st.session_state.categories[category].append(keyword)
+        save_categories()
+        return True
+    
+    return False
+
 def main():
     st.title("Data Visualization App")
 
@@ -163,7 +172,14 @@ def main():
                 )
                 save_btn = st.button("Save Changes")
                 if save_btn:
-                    pass
+                    for idx, row in edited_df.iterrows():
+                        new_category = row["Category"]
+                        if new_category == st.session_state.debits_df.at[idx, "Category"]:
+                            continue
+                        
+                        details = row["Details"]
+                        st.session_state.debits_df.at[idx, "Category"] = new_category
+                        add_item_to_category(new_category, details)
 
                 # CHART
                 if not debitData.empty and "Amount" in debitData.columns:
