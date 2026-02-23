@@ -30,7 +30,18 @@ def add_category_callback():
 
     st.session_state.new_category_input = ""
 
-
+def add_Category_column(df):
+    # add Category column
+    df["Category"] = "Uncategorized"
+    for category, keywords in st.session_state.categories.items():
+        if category == "Uncategorized" or not keywords:
+            continue
+        lower_keywords = [kw.lower().strip() for kw in keywords]
+        for idx, row in df.iterrows():
+            details = row.get("Details", "").lower().strip()
+            if details in lower_keywords:
+                df.at[idx, "Category"] = category
+    return df
 
 def load_transactions(file):
     try:
@@ -90,7 +101,8 @@ def load_transactions(file):
             except Exception as e:
                 st.warning(f"Could not parse 'Date' column: {e}")
 
-        return df
+
+        return add_Category_column(df)
     except Exception as e:
         st.error(f"Error loading file: {e}")
         return None
