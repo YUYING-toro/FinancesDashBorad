@@ -130,6 +130,7 @@ def main():
         payData=handle_payment(currentFile)
         if payData is not None:
             debitData, creditData = payData
+            st.session_state.debits_df = debitData.copy() #copy debitData for display only few columns
             tab1, tab2 = st.tabs(["Debit Transactions", "Credit Transactions"])
 
             with tab1:
@@ -143,8 +144,27 @@ def main():
                     on_click=add_category_callback
                 )
                 #DISPLAY FORM
-                st.write("### Debit Transactions")
-                st.dataframe(debitData)
+                # st.write("### Debit Transactions")
+                # st.dataframe(debitData)
+                st.subheader("Your Expenses")
+                edited_df = st.data_editor(
+                    st.session_state.debits_df[["Date", "Details", "Amount", "Category"]],
+                    column_config={
+                        "Date": st.column_config.DateColumn("Date", format="DD/MM/YYYY"),
+                        "Amount": st.column_config.NumberColumn("Amount", format="%.2f CAD"),
+                        "Category": st.column_config.SelectboxColumn(
+                            "Category",
+                            options=list(st.session_state.categories.keys())
+                        )
+                    },
+                    hide_index=True,
+                    use_container_width=True,
+                    key="category_editor"
+                )
+                save_btn = st.button("Save Changes")
+                if save_btn:
+                    pass
+
                 # CHART
                 if not debitData.empty and "Amount" in debitData.columns:
                     fig_debit = px.histogram(debitData, x="Amount", nbins=30, title="Debit Amount Distribution")
