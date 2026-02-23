@@ -180,11 +180,30 @@ def main():
                         details = row["Details"]
                         st.session_state.debits_df.at[idx, "Category"] = new_category
                         add_item_to_category(new_category, details)
+                        st.rerun()
 
-                # CHART
+                # CHART TO DISPLAY DEBIT DATA
                 if not debitData.empty and "Amount" in debitData.columns:
                     fig_debit = px.histogram(debitData, x="Amount", nbins=30, title="Debit Amount Distribution")
                     st.plotly_chart(fig_debit)
+
+                #CHART AND FORM TO DISPLAY CATEGORY DATA
+                st.subheader("Expenses by Category")
+                category_summary = debitData.groupby("Category")["Amount"].sum().reset_index()
+                category_summary = category_summary.sort_values(by="Amount", ascending=False)
+                st.dataframe(category_summary, column_config={
+                     "Amount": st.column_config.NumberColumn("Amount", format="%.2f CAD")   
+                    },
+                    use_container_width=True,
+                    hide_index=True
+                    )
+                fig = px.pie(
+                    category_summary,
+                    values="Amount",
+                    names="Category",
+                    title="Expenses by Category"
+                )
+                st.plotly_chart(fig, use_container_width=True)
 
             with tab2:
                 st.write("### Credit Transactions")
